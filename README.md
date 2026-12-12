@@ -29,6 +29,12 @@ Previous_Hour_Flow, Temp (°C), Precip. Amount (mm), Wind Spd (km/h),
 Hour_of_Day, Day_of_Week, Is_Weekend
 ```
 
+## The target classes
+
+![The three target classes across 998,787 station-hours, and each class's share through the day](images/target-classes.png)
+
+The notebook's three target classes across 998,787 Toronto station-hours, and how each class's share moves through the day. Drawn from the dataset the notebook itself produces - Bike Share Toronto trips for July to September 2024 from Toronto Open Data, joined with Environment Canada hourly weather for Toronto City Centre - because the notebook contains no plotting code of its own.
+
 ## State of the notebook
 
 The notebook is the proposal plus data preparation. It builds the merged feature table and encodes the target class; the ensemble models named in the proposal (section 4, intended experiments) are not trained in it yet. The data paths point at a mounted Google Drive folder, so it runs in Colab or with the folder placed at the same path.
