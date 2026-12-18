@@ -37,9 +37,13 @@ The notebook's three target classes across 998,787 Toronto station-hours, and ho
 
 ## State of the notebook
 
-The notebook is the proposal plus data preparation. It builds the merged feature table and encodes the target class; the ensemble models named in the proposal (section 4, intended experiments) are not trained in it yet. The data paths point at a mounted Google Drive folder, so it runs in Colab or with the folder placed at the same path.
+`main.ipynb` is the proposal plus data preparation: it builds the merged feature table and encodes the target class. The ensemble models named in the proposal (section 4) are trained and evaluated in the Kaggle notebook below, on the same pipeline, with July and August as training months and September held out. The paths in `main.ipynb` point at a mounted Google Drive folder, so it runs in Colab or with the folder placed at the same path.
 
 `Project_proposal_group27.pdf` is the written proposal the notebook follows.
+
+## Kaggle Notebook
+
+The whole pipeline runs end to end on Kaggle: [Toronto Bike Share Station Availability: Hour-Ahead Risk Classification with Ensembles](https://www.kaggle.com/code/elsayedelmandoh/toronto-bike-share-station-availability-ensembles).
 
 ---
 
