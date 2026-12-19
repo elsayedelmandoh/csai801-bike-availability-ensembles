@@ -45,6 +45,8 @@ The notebook's three target classes across 998,787 Toronto station-hours, and ho
 
 The whole pipeline runs end to end on Kaggle: [Toronto Bike Share Station Availability: Hour-Ahead Risk Classification with Ensembles](https://www.kaggle.com/code/elsayedelmandoh/toronto-bike-share-station-availability-ensembles).
 
+Weights & Biases: [toronto-bike-share-station-availability-ensembles](https://forge.coreweave.com/wandb/elsayedelmandoh7/toronto-bike-share-station-availability-ensembles) - the logged run.
+
 ---
 
 Elsayed Elmandoh - NLP/LLM Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
